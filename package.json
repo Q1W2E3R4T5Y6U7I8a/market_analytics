@@ -18,7 +18,11 @@
     "gh-pages": "^6.3.0",
     "http-server": "^14.1.1"
   },
-  "keywords": ["forex", "charts", "trading"],
+  "keywords": [
+    "forex",
+    "charts",
+    "trading"
+  ],
   "author": "Makar_Karma",
   "license": "ISC"
 }
