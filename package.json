@@ -1,8 +1,8 @@
 {
-  "homepage": "https://Q1W2E3R4T5Y6U7I8a.github.io/forex",
-  "name": "forex",
+  "homepage": "https://Q1W2E3R4T5Y6U7I8a.github.io/market_analytics",
+  "name": "market_analytics",
   "version": "1.0.0",
-  "description": "Forex dashboard",
+  "description": "market_analytics",
   "main": "index.html",
   "scripts": {
     "start": "npx http-server . -p 3000",
